@@ -1,0 +1,99 @@
+/* Page */
+body {
+  background: #f5f6fa;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+/* Text area */
+#editor {
+  width: 80%;
+  height: 120px;
+  font-size: 24px;
+  direction: rtl;
+  text-align: right;
+  margin: 20px auto;
+  display: block;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #bbb;
+}
+
+/* Keyboard container */
+.keyboard {
+  background: #e9ecf3;
+  padding: 16px;
+  border-radius: 10px;
+  display: inline-block;
+}
+
+/* Each row */
+.row {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 6px;
+}
+
+/* Base key */
+.key {
+  position: relative;
+  width: 54px;
+  height: 54px;
+  background: #dfe3ee;
+  border-radius: 4px;
+  box-shadow: 0 1px 1px rgba(0,0,0,0.2);
+  font-family: Arial, sans-serif;
+  user-select: none;
+}
+
+/* Width variants */
+.key.wide {
+  width: 90px;
+}
+
+.key.extra-wide {
+  width: 110px;
+}
+
+.key.space {
+  width: 320px;
+}
+
+/* English key */
+.key .center {
+  position: absolute;
+  top: 18px;
+  left: 22px;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+/* Shift character */
+.key .shift {
+  position: absolute;
+  top: 4px;
+  left: 6px;
+  font-size: 11px;
+}
+
+/* AltGr character */
+.key .altgr {
+  position: absolute;
+  bottom: 4px;
+  right: 6px;
+  font-size: 13px;
+}
+
+/* Normal Arabic */
+.key .normal {
+  position: absolute;
+  bottom: 4px;
+  left: 6px;
+  font-size: 14px;
+}
+
+/* Active (pressed) */
+.key.active {
+  background: #4caf50;
+  color: white;
+}
